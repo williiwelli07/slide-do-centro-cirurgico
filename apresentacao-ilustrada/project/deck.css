@@ -1,0 +1,14 @@
+body{font-family:'Public Sans',Arial,sans-serif;color:#14233f;}
+section{background:#f1f5fc;}
+h1,h2,h3{font-family:'Bricolage Grotesque',Arial,sans-serif;margin:0;color:#14233f;}
+p{margin:0;}
+.pano{background:#1d4e9e;}
+.janela{position:absolute;box-sizing:border-box;background:#f8fafe;border:14px solid #ffc93c;}
+.metade{position:absolute;top:0;width:960px;height:1080px;box-sizing:border-box;}
+.clara{background:#dce7f8;}
+.escura{background:#1d4e9e;}
+.secao{position:absolute;left:80px;top:64px;width:840px;font-size:34px;line-height:1.25;font-weight:600;color:#1d4e9e;}
+.desenho{position:absolute;left:80px;top:190px;width:800px;height:560px;}
+.top{position:absolute;left:80px;top:810px;width:800px;font-size:54px;line-height:1.12;font-weight:700;}
+.escura .top{color:#f8fafe;}
+.lab{position:absolute;margin:0;line-height:1.2;text-align:center;}

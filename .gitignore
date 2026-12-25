@@ -1,0 +1,11 @@
+# Gerados pelos scripts
+__pycache__/
+shots/
+v.html
+atlas.html
+
+# Dependências e segredos
+node_modules/
+.env*
+*.pem
+*.key

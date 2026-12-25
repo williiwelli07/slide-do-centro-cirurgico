@@ -1,0 +1,236 @@
+{
+ "capa": {
+  "alt": "Dois cirurgiões operam sob o foco cirúrgico",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1551601651"
+ },
+ "conceito": {
+  "alt": "Sala cirúrgica vazia, com mesa de operação e foco",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1920,
+  "h": 720,
+  "nd": false,
+  "src": "uh/1551076805"
+ },
+ "rotina": {
+  "alt": "Profissional de touca e avental cirúrgico trabalha diante de monitores",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1599045118108"
+ },
+ "podc": {
+  "alt": "Profissionais de saúde conversam diante de um computador",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1666214280557"
+ },
+ "integracao": {
+  "alt": "Autoclaves da CME do HC-UFG, em Goiânia",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hc-ufg/comunicacao/noticias/centro-de-material-e-esterilizacao-do-hc-ufg-passa-a-funcionar-em-novo-espaco-no-edificio-de-internacao\">HC-UFG/Ebserh, gov.br</a> (CC BY-ND 3.0)",
+  "w": 1440,
+  "h": 1080,
+  "nd": true,
+  "src": "gv/g19"
+ },
+ "areas": {
+  "alt": "Recepção de um hospital, área de circulação livre",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1519494026892"
+ },
+ "ambientes": {
+  "alt": "Sala de operação com mesa, foco e monitores",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1920,
+  "h": 720,
+  "nd": false,
+  "src": "uh/1516549655169"
+ },
+ "srpa": {
+  "alt": "Leito hospitalar com grades e monitor",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1580281657702"
+ },
+ "circulacao": {
+  "alt": "Equipe com roupa privativa caminha por um corredor de hospital",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1516841273335"
+ },
+ "enfermagem": {
+  "alt": "Profissional de enfermagem de uniforme e estetoscópio",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1920,
+  "h": 720,
+  "nd": false,
+  "src": "uh/1584432810601"
+ },
+ "dupla": {
+  "alt": "Equipe prepara a sala de cirurgia no Huap-UFF, em Niterói",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/huap-uff/comunicacao/noticias/huap-uff-abre-novo-centro-cirurgico-no-ambulatorio\">Huap-UFF/Ebserh, gov.br</a> (CC BY-ND 3.0)",
+  "w": 1600,
+  "h": 1200,
+  "nd": true,
+  "src": "gv/g13"
+ },
+ "medicos": {
+  "alt": "Cirurgião com touca e máscara durante uma operação",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1551190822"
+ },
+ "lideranca": {
+  "alt": "Equipe cirúrgica em círculo sob o foco, vista de baixo",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1579684385127"
+ },
+ "preparo": {
+  "alt": "Sala cirúrgica pronta no HU-Unifap, em Macapá",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://www.gov.br/hubrasil/pt-br/comunicacao/noticias/hospital-da-rede-ebserh-no-amapa-inaugurou-unidade-de-bloco-cirurgico-nesta-sexta-feira-10\">HU-Unifap/Ebserh, gov.br</a> (CC BY-ND 3.0)",
+  "w": 1280,
+  "h": 1059,
+  "nd": true,
+  "src": "gv/g4"
+ },
+ "conferencia": {
+  "alt": "Profissional organiza instrumentos cirúrgicos",
+  "pos": "50% 50%",
+  "credito": "Petty Officer 2nd Class Eddie Harrison, <a href=\"https://commons.wikimedia.org/wiki/File:Operating_Room_and_Sterilization_DVIDS286912.jpg\">Wikimedia Commons</a> (domínio público)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "co/164"
+ },
+ "estoque": {
+  "alt": "Farmacêutico confere uma embalagem entre prateleiras",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1580281658626"
+ },
+ "desperdicio": {
+  "alt": "Área de montagem de materiais da CME do HC-UFG",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hc-ufg/comunicacao/noticias/centro-de-material-e-esterilizacao-do-hc-ufg-passa-a-funcionar-em-novo-espaco-no-edificio-de-internacao\">HC-UFG/Ebserh, gov.br</a> (CC BY-ND 3.0)",
+  "w": 1440,
+  "h": 1080,
+  "nd": true,
+  "src": "gv/g20"
+ },
+ "recepcao": {
+  "alt": "Profissional de saúde conversa com paciente",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1631217868264"
+ },
+ "assistencia": {
+  "alt": "Suporte com soro",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1920,
+  "h": 720,
+  "nd": false,
+  "src": "uh/1516574187841"
+ },
+ "checklist": {
+  "alt": "Equipe cirúrgica reunida ao redor do paciente",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1579684453423"
+ },
+ "transferencia": {
+  "alt": "Enfermaria com leitos arrumados",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1538108149393"
+ },
+ "erros": {
+  "alt": "Instrumentos cirúrgicos sendo recolhidos após a cirurgia",
+  "pos": "50% 50%",
+  "credito": "Tech. Sgt. Tyrona Lawson, <a href=\"https://commons.wikimedia.org/wiki/File:Healing_the_wounds_of_freedom_160610-F-HX936-054.jpg\">Wikimedia Commons</a> (domínio público)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "co/117"
+ },
+ "biosseguranca": {
+  "alt": "Mãos calçam luvas de procedimento",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1584820927498"
+ },
+ "protocolos": {
+  "alt": "Equipe em sala cirúrgica cercada de monitores",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1504439468489"
+ },
+ "comunicacao": {
+  "alt": "Dois profissionais trabalham juntos em uma cirurgia",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1920,
+  "h": 720,
+  "nd": false,
+  "src": "uh/1581595220892"
+ },
+ "conclusao": {
+  "alt": "Cirurgiã de touca verde durante uma operação",
+  "pos": "50% 50%",
+  "credito": "<a href=\"https://unsplash.com/license\">Unsplash</a> (licença Unsplash)",
+  "w": 1300,
+  "h": 1325,
+  "nd": false,
+  "src": "uh/1571772996211"
+ }
+}

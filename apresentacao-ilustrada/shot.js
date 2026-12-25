@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const o=JSON.parse(fs.readFileSync('project/deck.json')).order;const css=fs.readFileSync('project/deck.css','utf8');const pg=await b.newPage({viewport:{width:1920,height:1080}});
+await pg.setContent('<meta charset=utf8><style>'+css+' section{position:relative;width:1920px;height:1080px;overflow:hidden;margin-bottom:0} aside{display:none}body{margin:0}</style>'+o.map(i=>fs.readFileSync('project/slides/'+i+'.html','utf8')).join(''));
+fs.mkdirSync('shots',{recursive:true});for(let i=0;i<o.length;i++)await(await pg.$('#'+o[i])).screenshot({path:`shots/${String(i).padStart(2,'0')}.png`});await b.close()})()

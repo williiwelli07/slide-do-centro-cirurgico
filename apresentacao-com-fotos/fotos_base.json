@@ -1,0 +1,97 @@
+{
+ "capa": {
+  "alt": "Dois cirurgiões operam sob o foco cirúrgico",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "conceito": {
+  "alt": "Sala cirúrgica vazia, com mesa de operação e foco",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "rotina": {
+  "alt": "Mãos digitam em um notebook ao lado de um estetoscópio",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "podc": {
+  "alt": "Profissionais de saúde conversam diante de um computador",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "areas": {
+  "alt": "Recepção de um hospital, área de circulação livre",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "ambientes": {
+  "alt": "Sala de operação com mesa, foco e monitores",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "circulacao": {
+  "alt": "Equipe com roupa privativa caminha por um corredor de hospital",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "enfermagem": {
+  "alt": "Profissional de enfermagem de uniforme e estetoscópio",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "medicos": {
+  "alt": "Cirurgião com touca e máscara durante uma operação",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "lideranca": {
+  "alt": "Equipe cirúrgica em círculo sob o foco, vista de baixo",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "conferencia": {
+  "alt": "Seringa aspira medicamento de um frasco",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "estoque": {
+  "alt": "Farmacêutico confere uma embalagem entre prateleiras",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "checklist": {
+  "alt": "Equipe cirúrgica reunida ao redor do paciente",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "transferencia": {
+  "alt": "Leito hospitalar com grades e monitor",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "erros": {
+  "alt": "Radiografia de uma mão no negatoscópio",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "biosseguranca": {
+  "alt": "Mãos calçam luvas de procedimento",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "protocolos": {
+  "alt": "Equipe em sala cirúrgica cercada de monitores",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "comunicacao": {
+  "alt": "Dois profissionais trabalham juntos em uma cirurgia",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ },
+ "conclusao": {
+  "alt": "Cirurgiã de touca verde durante uma operação",
+  "pos": "50% 50%",
+  "credito": "Unsplash (licença Unsplash)"
+ }
+}
